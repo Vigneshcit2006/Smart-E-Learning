@@ -1,0 +1,14 @@
+[
+  { "id": "programming", "name": "Programming", "iconName": "programming", "courseCount": 2 },
+  { "id": "ai", "name": "Artificial Intelligence", "iconName": "ai", "courseCount": 1 },
+  { "id": "ml", "name": "Machine Learning", "iconName": "ml", "courseCount": 1 },
+  { "id": "data_science", "name": "Data Science", "iconName": "data_science", "courseCount": 1 },
+  { "id": "cyber_security", "name": "Cyber Security", "iconName": "cyber_security", "courseCount": 1 },
+  { "id": "cloud", "name": "Cloud Computing", "iconName": "cloud", "courseCount": 1 },
+  { "id": "web_dev", "name": "Web Development", "iconName": "web_dev", "courseCount": 2 },
+  { "id": "android", "name": "Android", "iconName": "android", "courseCount": 2 },
+  { "id": "iot", "name": "IoT", "iconName": "iot", "courseCount": 1 },
+  { "id": "devops", "name": "DevOps", "iconName": "devops", "courseCount": 1 },
+  { "id": "ui_ux", "name": "UI/UX Design", "iconName": "ui_ux", "courseCount": 1 },
+  { "id": "business", "name": "Business", "iconName": "business", "courseCount": 1 }
+]

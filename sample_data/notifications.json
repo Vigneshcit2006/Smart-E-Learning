@@ -1,0 +1,6 @@
+[
+  { "id": "notif_1", "userId": "REPLACE_WITH_TEST_USER_UID", "title": "New course available", "message": "Check out the new Advanced Kotlin course, now live!", "type": "NEW_COURSE", "relatedCourseId": "course_kotlin_advanced", "isRead": false, "createdAt": 1727700000000 },
+  { "id": "notif_2", "userId": "REPLACE_WITH_TEST_USER_UID", "title": "Assignment reminder", "message": "Don't forget to complete Lesson 3 of Complete Android Development Bootcamp.", "type": "ASSIGNMENT_REMINDER", "relatedCourseId": "course_android_bootcamp", "isRead": false, "createdAt": 1727600000000 },
+  { "id": "notif_3", "userId": "REPLACE_WITH_TEST_USER_UID", "title": "Course updated", "message": "Python Programming Masterclass has 2 new lessons added.", "type": "COURSE_UPDATE", "relatedCourseId": "course_python_programming", "isRead": true, "createdAt": 1727500000000 },
+  { "id": "notif_4", "userId": "REPLACE_WITH_TEST_USER_UID", "title": "Welcome to Smart E-Learning!", "message": "Explore our course catalog and start learning something new today.", "type": "ANNOUNCEMENT", "relatedCourseId": "", "isRead": true, "createdAt": 1727400000000 }
+]

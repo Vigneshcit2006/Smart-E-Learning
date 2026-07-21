@@ -1,0 +1,27 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // Profile images: any signed-in user can view (needed for avatars in reviews, instructor
+    // lists, etc.), but a user may only upload/replace their own image, capped at 5MB and
+    // restricted to image content types.
+    match /profile_images/{userId}.jpg {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+                   && request.auth.uid == userId
+                   && request.resource.size < 5 * 1024 * 1024
+                   && request.resource.contentType.matches('image/.*');
+    }
+
+    // Course/lesson assets (thumbnails, preview videos) are admin-managed and read-only here.
+    match /course_assets/{allPaths=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

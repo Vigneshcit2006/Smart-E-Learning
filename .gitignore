@@ -1,0 +1,28 @@
+*.iml
+.gradle
+**/.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Firebase
+app/google-services.json
+sample_data/serviceAccountKey.json
+sample_data/node_modules/
+
+# Keystore
+*.jks
+*.keystore
+
+# Local ad-hoc debug/testing artifacts (not curated demo assets)
+/screenshots/

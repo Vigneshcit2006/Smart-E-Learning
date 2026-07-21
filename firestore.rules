@@ -1,0 +1,93 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // --- Users ---
+    // Any signed-in user can read profiles (needed for instructor names, review authors, etc.)
+    // but a user can only create/update their own document, and only their own account.
+    match /users/{userId} {
+      allow read: if isSignedIn();
+      allow create: if isOwner(userId);
+      allow update: if isOwner(userId)
+                    && request.resource.data.uid == resource.data.uid;
+      allow delete: if false;
+    }
+
+    // --- Categories --- (admin-managed, read-only for clients)
+    match /categories/{categoryId} {
+      allow read: if isSignedIn();
+      allow write: if false;
+    }
+
+    // --- Courses --- (admin-managed content; create/delete and general edits are read-only
+    // for clients). Enrolling and submitting a review are legitimate student actions that need
+    // to bump enrolledCount / rating / ratingCount as a side effect, so those three fields (and
+    // only those three) may be updated by any signed-in user; everything else stays locked down
+    // for a trusted server-side/admin process in production.
+    match /courses/{courseId} {
+      allow read: if isSignedIn();
+      allow update: if isSignedIn()
+                    && request.resource.data.diff(resource.data).affectedKeys()
+                         .hasOnly(['enrolledCount', 'rating', 'ratingCount']);
+      allow create, delete: if false;
+    }
+
+    // --- Lessons --- (admin-managed, read-only for clients)
+    match /lessons/{lessonId} {
+      allow read: if isSignedIn();
+      allow write: if false;
+    }
+
+    // --- Reviews --- a user may create their own review and read all reviews,
+    // but cannot edit or delete another student's review.
+    match /reviews/{reviewId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if isSignedIn() && resource.data.userId == request.auth.uid;
+    }
+
+    // --- Progress --- a user can only read/write their own learning progress. Two read shapes
+    // both need to work: a direct-by-id get() for a course that may not have progress yet
+    // (resource == null — allowed since there's nothing to protect on a nonexistent doc), and a
+    // whereEqualTo("userId", uid) query for the Home "Continue Learning" rail (Firestore can only
+    // verify a list query against a rule that checks the same field the query already filters on,
+    // so this must key off resource.data.userId, not the document id).
+    match /progress/{progressId} {
+      allow read: if isSignedIn() && (resource == null || resource.data.userId == request.auth.uid);
+      allow write: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+    }
+
+    // --- Bookmarks --- kept primarily in local Room storage in this app (not currently synced
+    // to Firestore), but scoped the same way as progress in case that changes later.
+    match /bookmarks/{bookmarkId} {
+      allow read: if isSignedIn() && (resource == null || resource.data.userId == request.auth.uid);
+      allow write: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+    }
+
+    // --- Notifications --- a user may only read/mark-read their own notifications;
+    // creation is restricted to trusted server-side/admin processes.
+    match /notifications/{notificationId} {
+      allow read: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow update: if isSignedIn() && resource.data.userId == request.auth.uid
+                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['isRead']);
+      allow create, delete: if false;
+    }
+
+    // --- Certificates --- issued upon course completion; a user can read only their own,
+    // issuance is expected to run through a trusted server-side/admin process in production.
+    match /certificates/{certificateId} {
+      allow read: if isSignedIn() && resource.data.userId == request.auth.uid;
+      allow create: if isSignedIn() && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if false;
+    }
+  }
+}

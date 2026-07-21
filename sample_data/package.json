@@ -1,0 +1,13 @@
+{
+  "name": "elearning-firestore-seed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-off script to seed sample Firestore data for the Smart E-Learning app.",
+  "main": "seed.js",
+  "scripts": {
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.3.1"
+  }
+}

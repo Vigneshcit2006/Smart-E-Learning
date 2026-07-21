@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart E-Learning</string>
+    <string name="default_notification_channel_id">elearning_default_channel</string>
+    <string name="default_notification_channel_name">General Notifications</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="remember_me">Remember me</string>
+    <string name="dont_have_account">Don\'t have an account? Sign up</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="verify_email_message">A verification link has been sent to your email. Please verify before continuing.</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_subtitle">Login to continue learning</string>
+    <string name="create_account">Create Account</string>
+    <string name="register_subtitle">Sign up to start your learning journey</string>
+    <string name="forgot_password_title">Forgot Password?</string>
+    <string name="forgot_password_subtitle">Enter your email and we\'ll send you a link to reset your password.</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="check_your_email">Check Your Email</string>
+    <string name="reset_link_sent_message">We\'ve sent a password reset link to your email address.</string>
+    <string name="back_to_login">Back to Login</string>
+
+    <!-- Home -->
+    <string name="featured_courses">Featured Courses</string>
+    <string name="popular_courses">Popular Courses</string>
+    <string name="recently_added">Recently Added</string>
+    <string name="continue_learning">Continue Learning</string>
+    <string name="recommended_for_you">Recommended for You</string>
+    <string name="categories">Categories</string>
+    <string name="see_all">See All</string>
+    <string name="search_hint">Search courses, instructors…</string>
+    <string name="home_greeting">Hello, learner! 👋</string>
+    <string name="home_greeting_subtitle">What would you like to learn today?</string>
+
+    <!-- Course details -->
+    <string name="enroll_now">Enroll Now</string>
+    <string name="continue_course">Continue</string>
+    <string name="lessons">Lessons</string>
+    <string name="reviews">Reviews</string>
+    <string name="about_course">About this course</string>
+    <string name="instructor">Instructor</string>
+    <string name="no_courses_found">No courses found in this category</string>
+    <string name="add_review">Add a Review</string>
+    <string name="submit">Submit</string>
+    <string name="your_rating">Your rating</string>
+    <string name="write_your_review">Write your review…</string>
+    <string name="enroll_to_unlock_lesson">Enroll to unlock this lesson</string>
+    <string name="no_reviews_yet">No reviews yet. Be the first to review this course!</string>
+    <string name="share_course_text">Check out \"%1$s\" on Smart E-Learning!</string>
+    <string name="login_required_message">Please login to continue</string>
+    <string name="review_added_success">Your review has been added</string>
+    <string name="enrolled_success">Enrolled successfully!</string>
+    <string name="lessons_count_format">%1$d lessons</string>
+    <string name="lessons_header_format">Lessons (%1$d)</string>
+    <string name="progress_percentage_format">%1$d%% complete</string>
+
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_notifications">Notifications</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Search -->
+    <string name="recent_searches">Recent Searches</string>
+    <string name="clear_all">Clear All</string>
+    <string name="no_recent_searches">No recent searches yet</string>
+    <string name="no_results_found">No courses found</string>
+    <string name="no_results_found_subtitle">Try searching with different keywords</string>
+
+    <!-- Notifications -->
+    <string name="no_notifications">No notifications yet</string>
+    <string name="no_notifications_subtitle">We\'ll let you know when something new arrives</string>
+
+    <!-- Bookmarks -->
+    <string name="my_bookmarks">My Bookmarks</string>
+    <string name="no_bookmarks_yet">No bookmarks yet</string>
+    <string name="no_bookmarks_subtitle">Save courses and lessons to find them here later</string>
+
+    <!-- Errors -->
+    <string name="error_no_internet">No internet connection. Please try again.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_invalid_email">Enter a valid email address</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="retry">Retry</string>
+
+    <!-- Settings -->
+    <string name="dark_mode">Dark Mode</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="logout">Logout</string>
+    <string name="edit_profile">Edit Profile</string>
+
+    <!-- Profile -->
+    <string name="institution">Institution</string>
+    <string name="courses">Courses</string>
+    <string name="certificates">Certificates</string>
+    <string name="logout_confirm_title">Logout</string>
+    <string name="logout_confirm_message">Are you sure you want to logout of your account?</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="name">Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="change_profile_photo">Change profile photo</string>
+    <string name="profile_updated_successfully">Profile updated successfully</string>
+
+    <!-- Settings / theme -->
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <!-- About -->
+    <string name="version_format">Version %1$s</string>
+    <string name="about_description">Smart E-Learning is a modern e-learning platform designed to make quality education accessible to everyone, everywhere. Browse a rich catalog of courses across programming, data science, design, business and more, learn at your own pace with structured video lessons, track your progress, earn certificates upon completion, and stay motivated with a clean, distraction-free learning experience.</string>
+    <string name="developed_by_credits">Developed with care by the L2M team. Thank you for choosing Smart E-Learning as your partner in growth.</string>
+
+    <!-- Privacy Policy -->
+    <string name="privacy_policy_content"><![CDATA[Last updated: July 2026
+
+Smart E-Learning ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and safeguard your information when you use our mobile application.
+
+1. Information We Collect
+We collect information you provide directly to us, including your name, email address, phone number, institution, and profile photo when you create an account or edit your profile. We also collect usage data such as course enrollments, lesson progress, quiz results, bookmarks, and search history to personalize your learning experience. Basic device information, such as device model and operating system version, may be collected automatically to help us diagnose issues and improve app performance.
+
+2. How We Use Your Information
+Your information is used to create and manage your account, deliver course content, track your learning progress, issue certificates of completion, send you relevant notifications about courses and updates, and respond to your support requests. We may also use aggregated, anonymized data to improve our platform and develop new features. We do not sell your personal information to third parties.
+
+3. Data Storage & Security via Firebase
+Your data is securely stored using Google Firebase services, including Firebase Authentication, Cloud Firestore, and Firebase Storage. Firebase employs industry-standard encryption both in transit and at rest, and access to your data is restricted through strict security rules. While we take reasonable measures to protect your information, no method of electronic storage or transmission is completely secure, and we cannot guarantee absolute security.
+
+4. Third-Party Services
+We rely on trusted third-party service providers, including Google Firebase for authentication, database, storage, and push notifications, to operate our app. These providers process data solely on our behalf and are bound by their own privacy and security obligations. We do not share your personal information with advertisers or unrelated third parties.
+
+5. Your Rights
+You have the right to access, update, or delete your personal information at any time through the Edit Profile screen, or by contacting us directly. You may also request a copy of the data we hold about you or ask us to delete your account entirely, subject to any legal retention requirements.
+
+6. Contact Us
+If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact our support team at support@l2m.ai. We are happy to help.]]></string>
+
+    <!-- Terms of Service -->
+    <string name="terms_of_service_content"><![CDATA[Last updated: July 2026
+
+Please read these Terms of Service ("Terms") carefully before using the Smart E-Learning mobile application. By creating an account or using the app, you agree to be bound by these Terms.
+
+1. Acceptance of Terms
+By accessing or using Smart E-Learning, you confirm that you are at least 13 years of age and that you agree to comply with these Terms and our Privacy Policy. If you do not agree, please discontinue use of the app immediately.
+
+2. User Accounts
+You are responsible for maintaining the confidentiality of your account credentials and for all activity that occurs under your account. You agree to provide accurate and complete information when registering and to update it as needed. We reserve the right to suspend or terminate accounts that provide false information or violate these Terms.
+
+3. Course Content & Intellectual Property
+All course materials, videos, text, graphics, logos, and other content made available through the app are the property of Smart E-Learning or its licensors and are protected by copyright and other intellectual property laws. You may access course content for personal, non-commercial learning purposes only. You may not copy, reproduce, distribute, or create derivative works from course content without our prior written consent.
+
+4. Payments & Refunds
+Certain courses may require payment for enrollment. All fees are stated in the app prior to purchase and are charged through the applicable payment processor. Refunds, where applicable, are governed by the specific refund policy displayed at the time of purchase. We reserve the right to change course pricing at any time without prior notice.
+
+5. Prohibited Conduct
+You agree not to misuse the app, including but not limited to: sharing your account with others, attempting to gain unauthorized access to our systems, uploading harmful or illegal content, harassing other users or instructors, or using the app in any way that violates applicable laws or regulations.
+
+6. Termination
+We reserve the right to suspend or terminate your access to the app at our discretion, with or without notice, if you violate these Terms or engage in conduct that we deem harmful to the platform, other users, or our business.
+
+7. Limitation of Liability
+Smart E-Learning is provided on an "as is" and "as available" basis. To the fullest extent permitted by law, we disclaim all warranties, express or implied, and shall not be liable for any indirect, incidental, or consequential damages arising from your use of the app.
+
+8. Governing Law
+These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which Smart E-Learning operates, without regard to its conflict of law principles.
+
+9. Contact Us
+If you have questions about these Terms, please contact us at support@l2m.ai.]]></string>
+</resources>
